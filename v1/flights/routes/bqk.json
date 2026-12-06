@@ -1,1 +1,1 @@
-{"code":"BQK","generated_at":"2026-11-22T14:11:48Z","months":[],"schema_version":1}
+{"code":"BQK","generated_at":"2026-12-06T00:13:26Z","months":[{"flights":[{"cancelled":1,"carrier":"OO","days":4,"lands":838,"late":1,"leaves":761,"number":3967,"to_airport":"ATL","weekdays":32}],"month":"2026-01"}],"schema_version":1}
