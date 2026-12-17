@@ -1,1 +1,1 @@
-{"code":"AKN","generated_at":"2026-12-06T00:13:26Z","months":[{"flights":[{"cancelled":0,"carrier":"AS","days":30,"lands":1148,"late":1,"leaves":1079,"number":751,"to_airport":"ANC","weekdays":127}],"month":"2026-09"}],"schema_version":1}
+{"code":"AKN","generated_at":"2026-12-17T00:14:25Z","months":[{"flights":[{"cancelled":0,"carrier":"AS","days":2,"lands":1148,"late":0,"leaves":1079,"number":751,"to_airport":"ANC","weekdays":24}],"month":"2026-10"}],"schema_version":1}
