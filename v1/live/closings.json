@@ -1,1 +1,1 @@
-{"days":[{"announced":[20],"clocks":[],"day":"2026-12-24","details":[],"gaps":[109713],"manual":[],"reasons":[null],"shifts":[],"statuses":[0]}],"directory":{"districts":18227,"generated_on":"2026-10-14","schools":118211},"generated_at":"2026-12-24T11:55:52Z","schema_version":1}
+{"days":[{"announced":[0,25],"clocks":[],"day":"2026-12-24","details":[],"gaps":[103027,6685],"manual":[],"reasons":[null,null],"shifts":[],"statuses":[0,0]}],"directory":{"districts":18227,"generated_on":"2026-10-14","schools":118211},"generated_at":"2026-12-24T12:00:57Z","schema_version":1}
